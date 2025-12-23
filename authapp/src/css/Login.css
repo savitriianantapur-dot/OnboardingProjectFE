@@ -1,0 +1,96 @@
+.form {
+  width: 350px;
+  margin: 100px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+.form-now {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-now input {
+  width: 90%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+/* .input-field{
+  width: 90%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+ transition: border 0.3s, box-shadow 0.3s;
+} */
+
+.form-now input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+.btn {
+  width: 95%;
+  padding: 10px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #357ABD;
+}
+
+/* Register.css (or your existing css file) */
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;        /* wrapper takes full width of container */
+}
+
+.password-input {
+  width: 90%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+ transition: border 0.3s, box-shadow 0.3s;
+}
+
+/* toggle button placed on right inside wrapper */
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  font-size: 16px;
+  line-height: 1;
+}
